@@ -1,0 +1,47 @@
+MANUAL DIDÁTICO DE ACOMPANHAMENTO — MOTOR ELÉTRICO
+==================================================
+Código documental: ENG-DOC-MOT-011
+Revisão: 04 | Uso: exclusivamente educacional
+Equipamento/escopo: Motor elétrico MOTOR-LAB-03
+Assunto: Aquecimento, corrente, inspeções e limites de interpretação
+
+AVISO: Todos os dados, códigos e ocorrências são fictícios. Não utilizar como orientação operacional real.
+
+01. Apresentação do caso
+O motor elétrico simulado integra uma bancada de treinamento que registra corrente, temperatura e observações de turno. Os valores são apresentados para discussão de análise de dados e consulta documental, sem representar recomendações para equipamentos reais.
+
+02. Leituras e condições operacionais
+A temperatura de um motor pode variar conforme a carga e o ambiente, mas o acervo desta atividade não define um limite máximo numérico para esse equipamento. A ausência desse valor é intencional e deve ser reconhecida pelo sistema, mesmo que existam menções a aquecimento em vários trechos.
+
+03. Aquecimento e relatos
+Termos como motor quente, superaquecimento e elevação térmica podem aparecer em descrições informais. A aplicação deve procurar evidências sobre registro e encaminhamento, mas não deve inventar um valor-limite nem recomendar uma intervenção específica com base em um relato isolado.
+
+PASSAGEM DE REFERÊNCIA [MOT-01]
+O aquecimento acima da faixa habitual do motor deve ser registrado e investigado por equipe autorizada; o documento não estabelece um limite numérico de temperatura para esse motor.
+
+04. Corrente elétrica e hipóteses
+Oscilações de corrente são observações que precisam ser interpretadas junto a outras informações. Perguntas como “a corrente variou, então o motor quebrou?” exigem cuidado com conclusões causais. O material não oferece um diagnóstico automático nem um catálogo de falhas conclusivo.
+
+PASSAGEM DE REFERÊNCIA [MOT-02]
+Oscilações de corrente elétrica podem indicar variação de carga ou outra condição operacional; não permitem, isoladamente, diagnosticar uma falha.
+
+05. Histórico de inspeções
+O sistema de registros utiliza campos padronizados para facilitar auditoria e acompanhamento: identificação do equipamento, data, responsável e observações. A qualidade dos dados depende do preenchimento consistente. Comentários livres podem complementar o histórico, mas não substituem os campos essenciais.
+
+PASSAGEM DE REFERÊNCIA [MOT-03]
+O histórico de inspeções do motor deve registrar data, equipamento, responsável e observações encontradas.
+
+06. Exemplo de anotação
+Registro simulado: MOTOR-LAB-03, turno B, relato de aumento de temperatura em comparação com leituras anteriores, situação encaminhada para análise. O relato não inclui diagnóstico, valor máximo permitido nem resultado conclusivo de inspeção.
+
+07. Interpretação de documentos
+O sistema de recuperação deve distinguir a existência de um assunto da existência de uma resposta específica. Encontrar um trecho que contenha “temperatura” não permite responder a perguntas sobre o valor máximo se esse dado não estiver documentado.
+
+08. Limitações e revisão
+A revisão 04 acrescentou exemplos de registros e esclareceu que os números apresentados em outros manuais pertencem a equipamentos diferentes. Não é válido transferir para o motor o limite fictício de temperatura do CNC.
+
+ANEXO A — EXEMPLOS DE CONSULTAS E REGISTROS
+A pergunta de um usuário pode empregar sinônimos, paráfrases, abreviações ou códigos. Os registros apresentados são apenas material de contexto e não constituem respostas automáticas. A avaliação do sistema exige comparar as passagens recuperadas com evidências previamente definidas.
+
+ANEXO B — CONTROLE DIDÁTICO
+Documento produzido para a situação de aprendizagem de recuperação semântica. O conteúdo não foi validado por fabricante, equipe de segurança ou organização industrial real.

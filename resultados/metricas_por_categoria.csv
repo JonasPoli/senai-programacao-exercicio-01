@@ -1,0 +1,8 @@
+﻿categoria,n_perguntas,lexical_recall_em_k,semantico_recall_em_k,lexical_precisao_em_1,semantico_precisao_em_1
+código exato,2,1.0,1.0,1.0,0.5
+explícita,1,1.0,1.0,1.0,1.0
+inferência limitada,1,1.0,1.0,0.0,1.0
+paráfrase,6,0.6667,1.0,0.3333,0.6667
+sem evidência,3,0.1667,0.1667,0.0,0.3333
+sinônimo,2,0.5,1.0,0.0,0.0
+valor exato,1,1.0,1.0,1.0,1.0

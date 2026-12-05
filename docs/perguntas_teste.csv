@@ -1,0 +1,17 @@
+﻿id_pergunta,pergunta,categoria
+Q01,Como impedir que a peça se movimente enquanto o CNC trabalha?,paráfrase
+Q02,Qual é a temperatura máxima do CNC neste material didático?,valor exato
+Q03,O que conferir no sistema de óleo antes de ligar o centro de usinagem?,sinônimo
+Q04,O que fazer se a máquina de usinagem tremer fora do normal?,paráfrase
+Q05,Qual é o identificador exato do CNC?,código exato
+Q06,Como proceder se a furadeira fizer barulho estranho?,sinônimo
+Q07,Como evitar que a broca fique solta na furadeira?,paráfrase
+Q08,Quando é permitido retirar os cavacos da furadeira?,paráfrase
+Q09,Qual é a temperatura máxima numérica do motor? ,sem evidência
+Q10,Qual é o torque de aperto do mandril da furadeira? ,sem evidência
+Q11,O que registrar no histórico de inspeções do motor?,explícita
+Q12,Como agir se dois manuais apresentarem orientações incompatíveis?,paráfrase
+Q13,Qual é o código exato da furadeira?,código exato
+Q14,O que fazer antes de trabalhar perto de partes móveis?,paráfrase
+Q15,Oscilação na corrente prova que o motor está quebrado?,inferência limitada
+Q16,Qual é o fabricante do CNC? ,sem evidência

@@ -1,0 +1,17 @@
+# Dependencias do experimento oficial (recuperacao lexical x semantica).
+# O backend semantico padrao (LSA) usa apenas numpy: roda offline, sem chave
+# de API e sem download de modelo.
+numpy>=1.24
+
+# Interface de demonstracao (opcional).
+streamlit>=1.30
+pandas>=2.0
+
+# Extensao opcional de geracao (RAG) e backend de embeddings por API.
+# Necessario apenas se for usar --backend gemini ou src/rag.py.
+# A chave vai na variavel de ambiente GEMINI_API_KEY, nunca no codigo.
+google-genai>=1.0
+
+# Apenas para regerar RELATORIO_TECNICO.docx a partir do Markdown
+# (python ferramentas/md_para_docx.py RELATORIO_TECNICO.md RELATORIO_TECNICO.docx)
+python-docx>=1.1

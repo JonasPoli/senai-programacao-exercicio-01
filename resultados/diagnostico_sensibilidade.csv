@@ -1,0 +1,10 @@
+﻿experimento,configuracao,k_latente,recall_em_3,precisao_em_1,mrr,usado_no_experimento
+sensibilidade_k,energia=0.50,20,0.7812,0.5625,0.6771,nao
+sensibilidade_k,energia=0.60,28,0.7812,0.5625,0.6771,nao
+sensibilidade_k,energia=0.70,36,0.8438,0.5625,0.7083,sim
+sensibilidade_k,energia=0.80,45,0.7812,0.5625,0.6875,nao
+sensibilidade_k,energia=0.90,55,0.7188,0.5,0.6146,nao
+sensibilidade_k,energia=0.95,61,0.7188,0.5,0.6146,nao
+ablacao,lexical,,0.6562,0.375,0.5312,sim
+ablacao,lexical_radicalizado,,0.7188,0.5,0.6146,nao
+ablacao,semantico,36,0.8438,0.5625,0.7083,sim

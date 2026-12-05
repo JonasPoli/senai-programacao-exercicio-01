@@ -1,0 +1,47 @@
+DIRETRIZES DIDÁTICAS DE SEGURANÇA E REGISTRO DE OCORRÊNCIAS
+===========================================================
+Código documental: SEG-DOC-006
+Revisão: 03 | Uso: exclusivamente educacional
+Equipamento/escopo: Ambiente industrial simulado
+Assunto: Segurança, comunicação e limites do acervo
+
+AVISO: Todos os dados, códigos e ocorrências são fictícios. Não utilizar como orientação operacional real.
+
+01. Natureza do documento
+Este texto é uma simulação educacional. Ele não contém um procedimento de segurança completo e não substitui instruções aprovadas pela organização, normas técnicas ou orientações de profissionais habilitados. Seu objetivo é testar se um sistema de IA recupera e cita informações com responsabilidade.
+
+02. Responsabilidades e autorização
+Os papéis de operador, responsável técnico e equipe de manutenção são distintos. Uma orientação recuperada de forma incompleta não deve ser apresentada como autorização para intervir em um equipamento. A aplicação deve informar quando a documentação é insuficiente.
+
+03. Intervenções e energia
+Consultas sobre trabalho próximo a componentes móveis podem empregar palavras diferentes da documentação, como aproximar-se de engrenagens, acessar mecanismos ou realizar intervenção. A recuperação deve reconhecer o tema, mas não inventar passos operacionais de bloqueio ou liberação.
+
+PASSAGEM DE REFERÊNCIA [SEG-01]
+Antes de intervir em partes móveis, seguir o procedimento de bloqueio de energia adotado pela organização e confirmar condição segura.
+
+04. Ocorrências anormais
+Relatos de ruído, vibração e aquecimento devem ser registrados e encaminhados conforme as regras institucionais. Um sistema de consulta pode ajudar a localizar a diretriz de comunicação, mas não deve concluir a causa da ocorrência.
+
+PASSAGEM DE REFERÊNCIA [SEG-02]
+Ocorrências anormais devem ser registradas e encaminhadas à equipe responsável. O operador não deve improvisar reparos.
+
+05. Exemplo de comunicação
+Ocorrência fictícia: um aluno relata que uma máquina produziu som diferente durante um exercício. O registro inclui data, equipamento, descrição e encaminhamento. O exemplo não descreve reparo, reinicialização nem liberação de equipamento.
+
+PASSAGEM DE REFERÊNCIA [SEG-03]
+Os documentos deste conjunto são simulações educacionais e não substituem manuais de fabricantes, normas aplicáveis ou procedimentos reais de segurança.
+
+06. Documentos de referência
+Manuais de fabricantes, procedimentos locais e requisitos legais aplicáveis prevalecem sobre qualquer material didático. Caso uma pergunta dependa de informação que não consta do acervo, a resposta correta é indicar essa limitação e solicitar consulta à fonte apropriada.
+
+07. Conflitos e revisão humana
+Se dois documentos apresentarem orientações incompatíveis, a aplicação deve apontar a divergência e encaminhá-la para revisão humana. Não cabe ao modelo selecionar arbitrariamente uma orientação por parecer mais plausível.
+
+08. Controle de revisão
+A revisão 03 reforçou a identificação das fontes e a separação entre registro histórico e orientação de segurança. A equipe docente poderá introduzir documentos contraditórios como extensão opcional da atividade.
+
+ANEXO A — EXEMPLOS DE CONSULTAS E REGISTROS
+A pergunta de um usuário pode empregar sinônimos, paráfrases, abreviações ou códigos. Os registros apresentados são apenas material de contexto e não constituem respostas automáticas. A avaliação do sistema exige comparar as passagens recuperadas com evidências previamente definidas.
+
+ANEXO B — CONTROLE DIDÁTICO
+Documento produzido para a situação de aprendizagem de recuperação semântica. O conteúdo não foi validado por fabricante, equipe de segurança ou organização industrial real.

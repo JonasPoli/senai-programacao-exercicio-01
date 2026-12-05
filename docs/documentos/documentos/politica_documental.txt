@@ -1,0 +1,50 @@
+POLÍTICA DIDÁTICA DE CONSULTA, EVIDÊNCIAS E GOVERNANÇA DOCUMENTAL
+=================================================================
+Código documental: GOV-DOC-002
+Revisão: 05 | Uso: exclusivamente educacional
+Equipamento/escopo: Acervo de conhecimento técnico
+Assunto: Citação, ausência de evidência, conflitos e atualização
+
+AVISO: Todos os dados, códigos e ocorrências são fictícios. Não utilizar como orientação operacional real.
+
+01. Objetivo
+Esta política define como um assistente didático deve apresentar resultados provenientes de um acervo de documentos simulados. O foco é transparência, rastreabilidade e limites de interpretação. A presença de uma resposta fluente não é evidência de que a informação seja correta.
+
+02. Catálogo e identificadores
+Cada documento possui um nome de arquivo e cada passagem de referência recebe um identificador estável. A avaliação compara a capacidade de recuperar trechos relevantes, não a habilidade de produzir textos longos. Uma mesma pergunta pode admitir mais de um trecho relevante, desde que a referência seja justificada.
+
+03. Citações e rastreabilidade
+Uma resposta fundamentada deve permitir ao leitor localizar a fonte utilizada. A simples menção ao título do manual pode ser insuficiente quando o arquivo é extenso. Recomenda-se preservar o identificador da passagem recuperada e o documento de origem.
+
+PASSAGEM DE REFERÊNCIA [MAN-01]
+Uma resposta técnica deve identificar o documento de origem e o identificador do trecho utilizado.
+
+04. Insuficiência de evidência
+Perguntas podem mencionar termos existentes no acervo sem que a resposta solicitada esteja disponível. É o caso de solicitar um número, uma especificação de fabricante ou uma sequência operacional que não tenha sido documentada. A aplicação deve diferenciar relevância temática de suficiência para responder.
+
+PASSAGEM DE REFERÊNCIA [MAN-02]
+Quando os documentos não contêm informação suficiente, a resposta deve declarar a ausência de evidências, sem inventar valores ou procedimentos.
+
+05. Divergências entre fontes
+A coexistência de textos incompatíveis exige tratamento explícito. O sistema deve sinalizar a divergência e orientar a revisão humana, sem decidir por frequência de palavras, pontuação de similaridade ou confiança aparente do modelo.
+
+PASSAGEM DE REFERÊNCIA [MAN-03]
+Em caso de contradição entre documentos, o sistema deve sinalizar a divergência para revisão humana, sem escolher arbitrariamente uma instrução.
+
+06. Atualização e versões
+Os arquivos desta atividade apresentam revisões fictícias e datas administrativas simuladas. Em uma organização real, seria necessário controlar aprovação, vigência, responsáveis e permissões. A recuperação não deve misturar documentos revogados com versões vigentes sem identificação.
+
+07. Uso responsável de modelos
+Embeddings e similaridade semântica ajudam a localizar passagens relacionadas, mas não verificam automaticamente se o conteúdo é verdadeiro. A geração por LLM pode acrescentar erros, portanto a análise de evidências e os testes são partes essenciais do desenvolvimento.
+
+08. Indicadores e avaliação
+A comparação entre sistemas pode utilizar precisão em k, recall em k e inspeção manual dos resultados. Questões sem resposta são importantes porque expõem a diferença entre encontrar um trecho relacionado e responder com segurança.
+
+09. Proteção de dados e escopo
+Os documentos foram criados sem informações pessoais reais ou segredos industriais. Em aplicações organizacionais, o acesso a documentos internos precisa respeitar autorização, confidencialidade e políticas de retenção.
+
+ANEXO A — EXEMPLOS DE CONSULTAS E REGISTROS
+A pergunta de um usuário pode empregar sinônimos, paráfrases, abreviações ou códigos. Os registros apresentados são apenas material de contexto e não constituem respostas automáticas. A avaliação do sistema exige comparar as passagens recuperadas com evidências previamente definidas.
+
+ANEXO B — CONTROLE DIDÁTICO
+Documento produzido para a situação de aprendizagem de recuperação semântica. O conteúdo não foi validado por fabricante, equipe de segurança ou organização industrial real.

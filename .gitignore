@@ -1,0 +1,13 @@
+# Segredos — nunca versionar
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Pacote de entrega (regerado por ferramentas/montar_entrega.py)
+ENTREGA_RAG_Semantico.zip

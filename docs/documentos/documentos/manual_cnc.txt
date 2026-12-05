@@ -1,0 +1,56 @@
+MANUAL DIDÁTICO DE OPERAÇÃO E ACOMPANHAMENTO — CENTRO DE USINAGEM CNC
+=====================================================================
+Código documental: ENG-DOC-CNC-014
+Revisão: 03 | Uso: exclusivamente educacional
+Equipamento/escopo: Centro de Usinagem CNC-LAB-01
+Assunto: Operação, inspeção, ocorrências e rastreabilidade
+
+AVISO: Todos os dados, códigos e ocorrências são fictícios. Não utilizar como orientação operacional real.
+
+01. Finalidade e abrangência
+Este documento descreve um cenário de laboratório para consulta documental e avaliação de sistemas de recuperação de informações. As referências a temperaturas e condições de operação são dados simulados, sem validade para equipamentos reais. A leitura deve ser interpretada como exercício de localização de evidências, não como autorização para executar tarefas de manutenção.
+
+02. Contexto do equipamento
+O centro de usinagem simulado integra uma célula didática na qual ordens de produção, medições e registros de inspeção são mantidos em sistemas separados. A equipe consulta o manual para compreender rotinas gerais e distinguir instruções documentadas de hipóteses. O nome comercial do fabricante não foi incluído no cadastro fornecido para esta atividade.
+
+03. Preparação da operação
+A preparação envolve conferir a documentação da tarefa, identificar a peça e confirmar que a condição da máquina é compatível com a atividade planejada. Os registros do laboratório distinguem verificações realizadas pelo operador de intervenções reservadas à equipe técnica. Não há neste conjunto uma lista completa de parâmetros de usinagem.
+
+PASSAGEM DE REFERÊNCIA [CNC-01]
+Antes de iniciar a operação do centro de usinagem, o operador deve conferir a fixação da peça no dispositivo de sujeição. Uma peça mal fixada pode se deslocar durante a usinagem.
+
+04. Fixação e estabilidade
+A documentação emprega expressões como dispositivo de sujeição, aperto da peça e estabilidade durante o processo. Uma ocorrência relatada como “a peça saiu do lugar” pode estar relacionada a esse assunto, mas a causa concreta deve ser investigada. A simples semelhança entre uma pergunta e um relato não substitui a leitura da orientação aplicável.
+
+PASSAGEM DE REFERÊNCIA [CNC-02]
+A inspeção de rotina inclui observar o nível do lubrificante e o funcionamento do sistema de lubrificação antes da partida.
+
+05. Lubrificação e inspeções
+Os registros distinguem a observação de níveis, a inspeção visual e a verificação do funcionamento de subsistemas. O laboratório registra o responsável, a data e eventuais anormalidades. A expressão “sistema de óleo” aparece frequentemente nas perguntas informais, embora o documento use nomenclatura mais específica.
+
+PASSAGEM DE REFERÊNCIA [CNC-03]
+Para fins exclusivamente didáticos, a temperatura máxima de operação indicada neste manual fictício é 65 °C.
+
+06. Temperatura e interpretação de medições
+Para este caso didático, o limite de temperatura está registrado em um trecho específico do catálogo. Outras temperaturas mencionadas em registros históricos ou exemplos não devem ser confundidas com o limite do equipamento. O fato de uma leitura estar próxima de um valor de referência não comprova, isoladamente, condição de falha.
+
+PASSAGEM DE REFERÊNCIA [CNC-04]
+Se houver vibração anormal, interromper a operação de forma segura e solicitar avaliação técnica. Não presumir a causa apenas pela vibração.
+
+07. Vibração e relatos de ocorrências
+Relatos como trepidação, tremor e vibração podem se referir a fenômenos semelhantes, mas não determinam automaticamente a origem de uma anormalidade. Um sistema de consulta deve recuperar a orientação documentada e evitar diagnósticos improvisados. Eventos de vibração devem ser contextualizados com a condição operacional registrada.
+
+PASSAGEM DE REFERÊNCIA [CNC-05]
+O identificador do equipamento de usinagem neste conjunto documental é CNC-LAB-01.
+
+08. Exemplo de registro de turno
+Registro fictício: turno A, equipamento CNC-LAB-01, observação de ruído intermitente sem conclusão técnica, encaminhamento para verificação documental. O relato não confirma defeito, não define procedimento de reparo e não altera os limites do manual.
+
+09. Controle de versões e lacunas
+A revisão 03 reorganizou os títulos para facilitar consultas. Não há dados de fabricante, especificações de torque de componentes ou parâmetros de produção detalhados neste documento. Perguntas sobre essas informações devem ser tratadas como não respondíveis com o material disponível.
+
+ANEXO A — EXEMPLOS DE CONSULTAS E REGISTROS
+A pergunta de um usuário pode empregar sinônimos, paráfrases, abreviações ou códigos. Os registros apresentados são apenas material de contexto e não constituem respostas automáticas. A avaliação do sistema exige comparar as passagens recuperadas com evidências previamente definidas.
+
+ANEXO B — CONTROLE DIDÁTICO
+Documento produzido para a situação de aprendizagem de recuperação semântica. O conteúdo não foi validado por fabricante, equipe de segurança ou organização industrial real.

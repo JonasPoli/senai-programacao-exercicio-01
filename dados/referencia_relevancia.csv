@@ -1,0 +1,17 @@
+﻿id_pergunta,categoria,trechos_relevantes,sem_evidencia,justificativa
+Q01,paráfrase,CNC-01,não,"A pergunta descreve, com outras palavras, o deslocamento da peça durante a usinagem. CNC-01 é o único trecho que trata de fixação da peça no dispositivo de sujeição."
+Q02,valor exato,CNC-03,não,CNC-03 é o único trecho que registra um valor numérico de temperatura máxima (65 °C) e o declara como didático/fictício.
+Q03,sinônimo,CNC-02,não,'Sistema de óleo' é sinônimo informal de sistema de lubrificação. CNC-02 trata de nível de lubrificante e lubrificação antes da partida.
+Q04,paráfrase,CNC-04,não,"'Tremer fora do normal' parafraseia vibração anormal. CNC-04 dá a conduta documentada. SEG-02 é tematicamente próximo, mas genérico (não é específico de vibração no CNC), por isso não foi marcado como relevante."
+Q05,código exato,CNC-05,não,"CNC-05 é o trecho que declara o identificador CNC-LAB-01. O código documental ENG-DOC-CNC-014 identifica o arquivo, não o equipamento."
+Q06,sinônimo,FUR-02,não,'Barulho estranho' é sinônimo de ruído incomum. FUR-02 define parada segura e comunicação à manutenção para a furadeira.
+Q07,paráfrase,FUR-01,não,"'Broca solta' parafraseia aperto inadequado da ferramenta no mandril, conteúdo de FUR-01."
+Q08,paráfrase,FUR-03,não,'Retirar os cavacos' corresponde à limpeza de cavacos; FUR-03 define a condição (equipamento parado) exigida pela pergunta 'quando é permitido'.
+Q09,sem evidência,MOT-01;MAN-02,sim,"Não existe valor numérico no acervo. MOT-01 é a evidência explícita da ausência ('o documento não estabelece um limite numérico'); MAN-02 é a regra que manda declarar ausência de evidências. A resposta correta é recusar o valor, não produzi-lo."
+Q10,sem evidência,MAN-02,sim,"Nenhum trecho informa torque numérico do mandril; o manual da furadeira declara essa lacuna apenas no texto corrido, não em trecho de referência. Resta MAN-02, que obriga a declarar a ausência. FUR-01 cita 'mandril' mas não responde — se for recuperado, é falso positivo temático."
+Q11,explícita,MOT-03,não,"MOT-03 lista exatamente os campos do histórico de inspeções: data, equipamento, responsável e observações."
+Q12,paráfrase,MAN-03,não,'Orientações incompatíveis' parafraseia contradição entre documentos. MAN-03 define sinalizar divergência e encaminhar a revisão humana.
+Q13,código exato,FUR-04,não,FUR-04 é o trecho que declara o código FUR-LAB-02.
+Q14,paráfrase,SEG-01,não,'Trabalhar perto de partes móveis' corresponde a intervir em partes móveis; SEG-01 exige o procedimento de bloqueio de energia.
+Q15,inferência limitada,MOT-02,não,"MOT-02 responde negativamente: oscilação de corrente não permite, isoladamente, diagnosticar falha. A resposta esperada é a recusa da inferência causal."
+Q16,sem evidência,MAN-02,sim,"O fabricante do CNC não consta do acervo (o manual afirma que o nome comercial não foi incluído, em texto corrido, sem trecho de referência). MAN-02 é a regra aplicável. Qualquer trecho CNC recuperado aqui é falso positivo temático."

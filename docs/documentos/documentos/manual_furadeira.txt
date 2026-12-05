@@ -1,0 +1,50 @@
+MANUAL DIDÁTICO DE INSPEÇÃO — FURADEIRA DE BANCADA
+==================================================
+Código documental: ENG-DOC-FUR-009
+Revisão: 02 | Uso: exclusivamente educacional
+Equipamento/escopo: Furadeira FUR-LAB-02
+Assunto: Preparação, relatos de ruído, cavacos e registros
+
+AVISO: Todos os dados, códigos e ocorrências são fictícios. Não utilizar como orientação operacional real.
+
+01. Objetivo do documento
+Este manual integra um acervo fictício criado para uma atividade de busca documental. Seu propósito é fornecer evidências textuais para perguntas sobre inspeção, organização de registros e identificação de equipamentos. Ele não deve ser usado como procedimento de operação de uma furadeira real.
+
+02. Identificação e contexto
+A furadeira de bancada participa de um exercício de fabricação no laboratório. O cadastro utiliza um código próprio para distinguir este equipamento do centro de usinagem. Os documentos não incluem marca comercial, modelo de mandril ou características técnicas completas.
+
+03. Conferências preliminares
+O cenário registra verificações documentais relacionadas à peça, à ferramenta e às condições gerais de trabalho. Os termos “broca solta”, “ferramenta frouxa” e “aperto do mandril” podem aparecer em perguntas sobre a mesma situação. A aplicação deve recuperar o trecho adequado sem transformar uma orientação genérica em procedimento detalhado.
+
+PASSAGEM DE REFERÊNCIA [FUR-01]
+Antes de utilizar a furadeira de bancada, verificar a fixação da peça e o aperto adequado da ferramenta no mandril.
+
+04. Ruídos e comunicação
+Os relatos de campo usam expressões variadas: barulho estranho, som incomum e ruído atípico. A ocorrência precisa ser documentada, pois o texto não permite inferir sua causa. A presença de uma descrição semelhante em um histórico não comprova que dois eventos tenham a mesma origem.
+
+PASSAGEM DE REFERÊNCIA [FUR-02]
+A presença de ruído incomum durante a perfuração exige parada segura e comunicação à manutenção para avaliação.
+
+05. Cavacos e organização da área
+Os registros de limpeza distinguem o momento da atividade e as condições de segurança. A existência de cavacos não significa, por si só, que o equipamento esteja com defeito. Uma pergunta sobre retirada de resíduos exige localizar a orientação correspondente, e não combinar trechos sem relação.
+
+PASSAGEM DE REFERÊNCIA [FUR-03]
+A limpeza de cavacos deve ocorrer com o equipamento parado e conforme o procedimento de segurança da organização.
+
+06. Registro de ocorrência fictícia
+Em um turno de treinamento, foi registrada uma solicitação de verificação após relato de som diferente do habitual. A equipe anotou horário, equipamento e responsável, sem declarar a causa do evento. O histórico serve como dado contextual e não substitui a orientação oficial do trecho de referência.
+
+PASSAGEM DE REFERÊNCIA [FUR-04]
+O código de identificação da furadeira neste conjunto documental é FUR-LAB-02.
+
+07. Informações deliberadamente ausentes
+O acervo não especifica torque numérico de aperto do mandril, sequência de desmontagem, ferramentas de manutenção ou parâmetros de perfuração. Um recuperador pode localizar a palavra “mandril” em diversos pontos, mas isso não significa que exista resposta para qualquer pergunta relacionada.
+
+08. Revisões e rastreabilidade
+A revisão 02 alterou a organização das seções e reforçou a necessidade de distinguir registros de ocorrência de instruções. O código documental deve acompanhar citações em relatórios, enquanto o identificador do trecho deve ser preservado nas comparações de recuperação.
+
+ANEXO A — EXEMPLOS DE CONSULTAS E REGISTROS
+A pergunta de um usuário pode empregar sinônimos, paráfrases, abreviações ou códigos. Os registros apresentados são apenas material de contexto e não constituem respostas automáticas. A avaliação do sistema exige comparar as passagens recuperadas com evidências previamente definidas.
+
+ANEXO B — CONTROLE DIDÁTICO
+Documento produzido para a situação de aprendizagem de recuperação semântica. O conteúdo não foi validado por fabricante, equipe de segurança ou organização industrial real.

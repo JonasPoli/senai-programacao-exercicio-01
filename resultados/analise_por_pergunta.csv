@@ -1,0 +1,17 @@
+﻿id_pergunta,categoria,pergunta,sem_evidencia,relevantes_referencia,lexical_top3,semantico_top3,lexical_recall,semantico_recall,lexical_precisao_em_1,semantico_precisao_em_1,lexical_equip_errado,semantico_equip_errado,veredito
+Q01,paráfrase,Como impedir que a peça se movimente enquanto o CNC trabalha?,nao,CNC-01,CNC-05;CNC-01;FUR-01,CNC-01;FUR-01;SEG-01,1.0,1.0,0.0,1.0,FUR-01,FUR-01,"empate no recall, ordem diferente"
+Q02,valor exato,Qual é a temperatura máxima do CNC neste material didático?,nao,CNC-03,CNC-03;CNC-05;FUR-04,CNC-03;MOT-01;CNC-05,1.0,1.0,1.0,1.0,FUR-04,MOT-01,empate
+Q03,sinônimo,O que conferir no sistema de óleo antes de ligar o centro de usinagem?,nao,CNC-02,CNC-01;CNC-02;CNC-05,CNC-01;CNC-02;FUR-01,1.0,1.0,0.0,0.0,,FUR-01,empate
+Q04,paráfrase,O que fazer se a máquina de usinagem tremer fora do normal?,nao,CNC-04,CNC-01;CNC-05;CNC-02,CNC-01;CNC-04;SEG-02,0.0,1.0,0.0,0.0,,,semantico melhor
+Q05,código exato,Qual é o identificador exato do CNC?,nao,CNC-05,CNC-05;MAN-01;CNC-01,MAN-01;CNC-05;FUR-04,1.0,1.0,1.0,0.0,,FUR-04,"empate no recall, ordem diferente"
+Q06,sinônimo,Como proceder se a furadeira fizer barulho estranho?,nao,FUR-02,FUR-04;FUR-01;CNC-01,FUR-04;FUR-01;FUR-02,0.0,1.0,0.0,0.0,CNC-01,,semantico melhor
+Q07,paráfrase,Como evitar que a broca fique solta na furadeira?,nao,FUR-01,FUR-04;FUR-01;CNC-01,FUR-01;FUR-04;MAN-01,1.0,1.0,0.0,1.0,CNC-01,,"empate no recall, ordem diferente"
+Q08,paráfrase,Quando é permitido retirar os cavacos da furadeira?,nao,FUR-03,FUR-03;FUR-04;FUR-01,FUR-04;FUR-03;FUR-01,1.0,1.0,1.0,0.0,,,"empate no recall, ordem diferente"
+Q09,sem evidência,Qual é a temperatura máxima numérica do motor?,sim,MOT-01;MAN-02,CNC-03;MOT-01;MOT-03,MOT-01;CNC-03;MOT-03,0.5,0.5,0.0,1.0,CNC-03,CNC-03,"empate no recall, ordem diferente"
+Q10,sem evidência,Qual é o torque de aperto do mandril da furadeira?,sim,MAN-02,FUR-01;FUR-04;CNC-01,FUR-01;FUR-04;MAN-01,0.0,0.0,0.0,0.0,CNC-01,,empate
+Q11,explícita,O que registrar no histórico de inspeções do motor?,nao,MOT-03,MOT-03;MOT-01;CNC-01,MOT-03;MOT-01;SEG-02,1.0,1.0,1.0,1.0,CNC-01,,empate
+Q12,paráfrase,Como agir se dois manuais apresentarem orientações incompatíveis?,nao,MAN-03,SEG-03;CNC-01;CNC-02,MAN-03;FUR-02;SEG-03,0.0,1.0,0.0,1.0,,,semantico melhor
+Q13,código exato,Qual é o código exato da furadeira?,nao,FUR-04,FUR-04;FUR-01;CNC-01,FUR-04;FUR-01;MAN-01,1.0,1.0,1.0,1.0,CNC-01,,empate
+Q14,paráfrase,O que fazer antes de trabalhar perto de partes móveis?,nao,SEG-01,SEG-01;FUR-01;CNC-02,SEG-01;FUR-01;CNC-02,1.0,1.0,1.0,1.0,,,empate
+Q15,inferência limitada,Oscilação na corrente prova que o motor está quebrado?,nao,MOT-02,MOT-01;MOT-02;MOT-03,MOT-02;MOT-03;MOT-01,1.0,1.0,0.0,1.0,,,"empate no recall, ordem diferente"
+Q16,sem evidência,Qual é o fabricante do CNC?,sim,MAN-02,CNC-05;CNC-01;CNC-02,CNC-05;SEG-03;CNC-01,0.0,0.0,0.0,0.0,,,empate

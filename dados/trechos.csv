@@ -1,0 +1,19 @@
+﻿id_trecho,documento,codigo_documental,texto
+CNC-01,manual_cnc.txt,ENG-DOC-CNC-014,"Antes de iniciar a operação do centro de usinagem, o operador deve conferir a fixação da peça no dispositivo de sujeição. Uma peça mal fixada pode se deslocar durante a usinagem."
+CNC-02,manual_cnc.txt,ENG-DOC-CNC-014,A inspeção de rotina inclui observar o nível do lubrificante e o funcionamento do sistema de lubrificação antes da partida.
+CNC-03,manual_cnc.txt,ENG-DOC-CNC-014,"Para fins exclusivamente didáticos, a temperatura máxima de operação indicada neste manual fictício é 65 °C."
+CNC-04,manual_cnc.txt,ENG-DOC-CNC-014,"Se houver vibração anormal, interromper a operação de forma segura e solicitar avaliação técnica. Não presumir a causa apenas pela vibração."
+CNC-05,manual_cnc.txt,ENG-DOC-CNC-014,O identificador do equipamento de usinagem neste conjunto documental é CNC-LAB-01.
+FUR-01,manual_furadeira.txt,ENG-DOC-FUR-009,"Antes de utilizar a furadeira de bancada, verificar a fixação da peça e o aperto adequado da ferramenta no mandril."
+FUR-02,manual_furadeira.txt,ENG-DOC-FUR-009,A presença de ruído incomum durante a perfuração exige parada segura e comunicação à manutenção para avaliação.
+FUR-03,manual_furadeira.txt,ENG-DOC-FUR-009,A limpeza de cavacos deve ocorrer com o equipamento parado e conforme o procedimento de segurança da organização.
+FUR-04,manual_furadeira.txt,ENG-DOC-FUR-009,O código de identificação da furadeira neste conjunto documental é FUR-LAB-02.
+MOT-01,manual_motor.txt,ENG-DOC-MOT-011,O aquecimento acima da faixa habitual do motor deve ser registrado e investigado por equipe autorizada; o documento não estabelece um limite numérico de temperatura para esse motor.
+MOT-02,manual_motor.txt,ENG-DOC-MOT-011,"Oscilações de corrente elétrica podem indicar variação de carga ou outra condição operacional; não permitem, isoladamente, diagnosticar uma falha."
+MOT-03,manual_motor.txt,ENG-DOC-MOT-011,"O histórico de inspeções do motor deve registrar data, equipamento, responsável e observações encontradas."
+MAN-01,politica_documental.txt,GOV-DOC-002,Uma resposta técnica deve identificar o documento de origem e o identificador do trecho utilizado.
+MAN-02,politica_documental.txt,GOV-DOC-002,"Quando os documentos não contêm informação suficiente, a resposta deve declarar a ausência de evidências, sem inventar valores ou procedimentos."
+MAN-03,politica_documental.txt,GOV-DOC-002,"Em caso de contradição entre documentos, o sistema deve sinalizar a divergência para revisão humana, sem escolher arbitrariamente uma instrução."
+SEG-01,procedimentos_seguranca.txt,SEG-DOC-006,"Antes de intervir em partes móveis, seguir o procedimento de bloqueio de energia adotado pela organização e confirmar condição segura."
+SEG-02,procedimentos_seguranca.txt,SEG-DOC-006,Ocorrências anormais devem ser registradas e encaminhadas à equipe responsável. O operador não deve improvisar reparos.
+SEG-03,procedimentos_seguranca.txt,SEG-DOC-006,"Os documentos deste conjunto são simulações educacionais e não substituem manuais de fabricantes, normas aplicáveis ou procedimentos reais de segurança."
