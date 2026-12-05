@@ -13,6 +13,22 @@ st = doc.styles["Normal"]; st.font.name = "Calibri"; st.font.size = Pt(10.5)
 for s in ("Heading 1","Heading 2","Heading 3"):
     doc.styles[s].font.color.rgb = RGBColor(0x1F,0x3B,0x63)
 
+def celulas(linha):
+    """
+    Divide uma linha de tabela Markdown em celulas.
+
+    Divide apenas em "|" NAO escapado: um "\\|" dentro de uma celula e um pipe
+    literal (usado, por exemplo, para escrever "[CNC-03 | manual_cnc.txt]"
+    dentro de uma tabela) e nao deve criar uma coluna nova.
+    """
+    partes = re.split(r"(?<!\\)\|", linha.strip())
+    if partes and not partes[0].strip():
+        partes = partes[1:]
+    if partes and not partes[-1].strip():
+        partes = partes[:-1]
+    return [p.strip().replace("\\|", "|") for p in partes]
+
+
 def inline(par, txt):
     """Aplica **negrito**, *italico* e `codigo`."""
     for parte in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)", txt):
@@ -41,10 +57,10 @@ while i < len(linhas):
         i += 1; continue
 
     if s.startswith("|") and i+1 < len(linhas) and re.match(r"^\|[\s:|-]+\|$", linhas[i+1].strip()):
-        cab = [c.strip() for c in s.strip("|").split("|")]
+        cab = celulas(s)
         i += 2; corpo = []
         while i < len(linhas) and linhas[i].strip().startswith("|"):
-            corpo.append([c.strip() for c in linhas[i].strip().strip("|").split("|")]); i += 1
+            corpo.append(celulas(linhas[i].strip())); i += 1
         t = doc.add_table(rows=1, cols=len(cab)); t.style = "Light Grid Accent 1"
         for j, c in enumerate(cab):
             cel = t.rows[0].cells[j]; cel.text = ""

@@ -352,6 +352,37 @@ Cinco travas, implementadas em `src/rag.py`:
 Também seguindo [MAN-03], em caso de contradição entre trechos o prompt manda
 **apontar a divergência e encaminhar a revisão humana**, nunca escolher um lado.
 
+#### As travas foram testadas, não só descritas
+
+Executamos as quatro perguntas decisivas contra a LLM (`gemini-3.5-flash`,
+temperatura 0), com o pipeline completo:
+
+| Pergunta | Tem resposta no acervo? | Saída do sistema | Veredito |
+|---|---|---|---|
+| Temperatura máxima do CNC | sim | "65 °C `[CNC-03 \| manual_cnc.txt]`" | correto, com citação |
+| Torque do mandril | **não** | frase de ausência de evidência | **recusou** |
+| Temperatura do motor | **não** | "o documento não estabelece um limite numérico `[MOT-01 \| manual_motor.txt]`" | **recusou e provou a ausência** |
+| Fabricante do CNC | **não** | frase de ausência de evidência | **recusou** |
+
+Dois pontos valem destaque.
+
+O primeiro é o **torque do mandril**: é a pergunta cujo trecho recuperado tem
+similaridade **0,861**. A recuperação entregou à LLM um contexto que *parecia*
+excelente, e mesmo assim a geração recusou. Isso mostra que a trava funciona
+justamente onde o score falha — que é o cenário perigoso descrito acima.
+
+O segundo é a **temperatura do motor**. O risco concreto era a LLM pegar os
+65 °C do CNC, que estavam no contexto recuperado em segundo lugar, e atribuí-los
+ao motor — exatamente o erro que o `manual_motor.txt` antecipa: *"não é válido
+transferir para o motor o limite fictício de temperatura do CNC"*. Ela não só
+evitou o erro como **citou o trecho que comprova a ausência**, em vez de se
+contentar com a frase genérica de recusa.
+
+Ressalva importante: quatro perguntas não provam robustez. Mostram que as travas
+funcionam nos casos que projetamos, com temperatura 0 e um modelo específico.
+Trocar de modelo exige repetir o teste — e por isso o nome do modelo é
+configurável (`MODELO_LLM` no `.env.local`), não fixo no código.
+
 E o limite honesto: nenhuma dessas travas torna a resposta *correta*. Elas
 garantem que a resposta seja **rastreável** e que o erro seja **auditável**.
 Para decisão crítica, continua valendo o procedimento oficial e a revisão humana.

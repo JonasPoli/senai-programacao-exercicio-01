@@ -40,6 +40,16 @@ O enunciado pede registrar as mudanças importantes de plano. Houve três:
    sensibilidade completa na seção 8 do relatório e adotamos o pior caso
    (0,719) como estimativa honesta do ganho.
 
+4. **Modelo de geração trocado, e tirado de dentro do código.** O
+   `gemini-2.5-flash`, escolhido no início, parou de aceitar novos usuários em
+   dezembro de 2026 e passou a devolver erro 404. Trocamos para
+   `gemini-3.5-flash`, mas a lição foi outra: prender o nome do modelo no
+   código torna o trabalho impossível de reexecutar meses depois. O nome virou
+   configuração (`MODELO_LLM` no `.env.local`), o erro 404 passou a ser tratado
+   com uma mensagem que explica a correção, e acrescentamos
+   `python src/rag.py --listar-modelos` para descobrir os nomes válidos. A
+   recuperação — a parte avaliada — nunca dependeu disso e continua offline.
+
 ## Correção que fizemos no texto gerado
 
 Uma primeira versão do relatório afirmava que a similaridade 0,861 da Q10 era
